@@ -1,0 +1,20 @@
+{
+  "name": "tabpfn_common_utils",
+  "package": "tabpfn-common-utils",
+  "version": "1.0.0",
+  "title": "مكتبة tabpfn_common_utils — مكتبة tabpfn_common_utils للغة APL للغة APL",
+  "description": "مكتبة tabpfn_common_utils للغة APL. كلمات عربية للغة APL تلف حزمة tabpfn_common_utils.",
+  "entry": "tabpfn_common_utils_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tabpfn-common-utils"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tabpfn_common_utils"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tabpfn_common_utils"
+}
