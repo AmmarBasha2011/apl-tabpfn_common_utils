@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة tabpfn_common_utils للغة APL
 
 مكتبة tabpfn_common_utils للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tabpfn_common_utils`.
